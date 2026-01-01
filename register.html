@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Smart Learning Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="register-container">
+  <h2>Create Your Account</h2>
+  <p class="subtitle">Start your learning journey 🚀</p>
+
+  <form id="registerForm">
+
+    <!-- BASIC DETAILS -->
+    <div class="field">
+      <label>Full Name *</label>
+      <input type="text" id="name" placeholder="Enter your full name">
+      <small class="error"></small>
+    </div>
+
+    <div class="field">
+      <label>Email Address *</label>
+      <input type="email" id="email" placeholder="example@gmail.com">
+      <small class="error"></small>
+    </div>
+
+    <div class="field">
+      <label>Mobile Number *</label>
+      <input type="text" id="mobile" placeholder="10-digit mobile number">
+      <small class="error"></small>
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="field">
+      <label>Password *</label>
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Create a strong password">
+        <span onclick="togglePassword()">👁</span>
+      </div>
+      <div class="strength" id="strength"></div>
+      <small class="error"></small>
+    </div>
+
+    <div class="field">
+      <label>Confirm Password *</label>
+      <input type="password" id="confirmPassword" placeholder="Re-enter password">
+      <small class="error"></small>
+    </div>
+
+    <!-- ROLE -->
+    <div class="field">
+      <label>Role *</label>
+      <select id="role">
+        <option value="">Select role</option>
+        <option>Student</option>
+        <option>Mentor</option>
+      </select>
+      <small class="error"></small>
+    </div>
+
+    <!-- PROFILE DETAILS -->
+    <div class="field">
+      <label>College / Organization</label>
+      <input type="text" id="college" placeholder="College / Company name">
+    </div>
+
+    <div class="field">
+      <label>Department / Domain</label>
+      <input type="text" id="domain" placeholder="ECE, CSE, Data, UI/UX">
+    </div>
+
+    <!-- PROGRAMMING PREFERENCES -->
+    <div class="field">
+      <label>Preferred Languages</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" value="HTML"> HTML</label>
+        <label><input type="checkbox" value="CSS"> CSS</label>
+        <label><input type="checkbox" value="JavaScript"> JavaScript</label>
+        <label><input type="checkbox" value="Python"> Python</label>
+        <label><input type="checkbox" value="Java"> Java</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Skill Level</label>
+      <select id="level">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+    </div>
+
+    <!-- GOALS -->
+    <div class="field">
+      <label>Your Goal</label>
+      <select id="goal">
+        <option>Learn from scratch</option>
+        <option>Prepare for interviews</option>
+        <option>Build real projects</option>
+        <option>Get internships / jobs</option>
+      </select>
+    </div>
+
+    <!-- TERMS -->
+    <div class="field checkbox">
+      <label>
+        <input type="checkbox" id="terms">
+        I agree to the Terms & Privacy Policy *
+      </label>
+      <small class="error"></small>
+    </div>
+
+    <button type="submit" id="submitBtn" disabled>Create Account</button>
+
+    <p class="login-link">
+      Already have an account? <a href="login.html">Login</a>
+    </p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

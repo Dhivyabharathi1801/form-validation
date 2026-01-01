@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fa;
+}
+
+.container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar ul li.active,
+.sidebar ul li:hover {
+  background: #4f46e5;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  min-width: 150px;
+  font-weight: bold;
+}
+
+.card span {
+  display: block;
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.approved { color: #16a34a; }
+.pending { color: #ca8a04; }
+.rejected { color: #dc2626; }
+
+/* TABLE */
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.status.approved { color: #16a34a; }
+.status.pending { color: #ca8a04; }
+.status.rejected { color: #dc2626; }
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.approve-btn { background: #16a34a; }
+.reject-btn { background: #dc2626; }
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.menu {
+  cursor: pointer;
+}
+
+.menu.active {
+  background: #4f46e5;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h2>Smart Learning Platform</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="dashboard">
+
+  <!-- PROFILE -->
+  <section class="card">
+    <h3>👤 Profile</h3>
+    <p><b>Name:</b> <span id="username">User</span></p>
+    <p><b>Role:</b> Student</p>
+    <p><b>Email:</b> user@email.com</p>
+  </section>
+
+  <!-- LEARNING -->
+  <section class="card">
+    <h3>📚 Learning Progress</h3>
+    <p>HTML & CSS</p>
+    <div class="progress">
+      <div class="progress-bar" style="width:80%">80%</div>
+    </div>
+
+    <p>JavaScript</p>
+    <div class="progress">
+      <div class="progress-bar" style="width:45%">45%</div>
+    </div>
+  </section>
+
+  <!-- APPLICATION STATUS -->
+  <section class="card">
+    <h3>📄 Applications</h3>
+    <ul>
+      <li>Frontend Developer – <span class="pending">Pending</span></li>
+      <li>Data Analyst – <span class="approved">Approved</span></li>
+    </ul>
+  </section>
+
+  <!-- GAMIFICATION -->
+  <section class="card">
+    <h3>🎮 Gamification</h3>
+    <p>🔥 Daily Streak: <b>7 days</b></p>
+    <p>⭐ Points: <b>1,250</b></p>
+    <p>🏅 Badge: <b>Intermediate</b></p>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="card">
+    <h3>🎓 My Certificates</h3>
+
+    <div class="certificate">
+      <p><b>HTML & CSS Fundamentals</b></p>
+      <p>ID: SLP-HTML-1023</p>
+      <p>Status: <span class="issued">Issued</span></p>
+      <button onclick="downloadCert()">Download PDF</button>
+    </div>
+
+    <div class="certificate">
+      <p><b>JavaScript Basics</b></p>
+      <p>Status: <span class="pending">In Progress</span></p>
+      <button disabled>Not Eligible</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="user.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recommended Jobs</title>
+  <link rel="stylesheet" href="apply.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header"> 
+  <h2>Recommended jobs for you</h2>
+  <div class="apply-box">
+    <span>You can select up to 5 jobs to apply</span>
+    <button id="applyBtn" disabled>Apply</button>
+  </div>
+</div>
+
+<div class="tabs">
+  <span class="tab active" data-tab="applies">Applies (27)</span>
+  <span class="tab" data-tab="profile">Profile (74)</span>
+  <span class="tab" data-tab="top">Top Candidate (19)</span>
+  <span class="tab" data-tab="preferences">Preferences (0)</span>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- JOB LIST -->
+  <div class="job-list" id="jobList"></div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="card">
+      <h4>Add preferences to get matching jobs</h4>
+
+      <div class="pref">
+        <span>Preferred job role</span>
+        <button>Add</button>
+      </div>
+<div class="container">
+
+  <!-- APPLIES -->
+  <div class="tab-content active" id="applies">
+    <div class="job-list" id="jobList"></div>
+  </div>
+
+  <!-- PROFILE -->
+  <div class="tab-content" id="profile">
+    <h3>Your Profile Matches</h3>
+    <p>Profile-based recommendations will appear here.</p>
+  </div>
+
+  <!-- TOP CANDIDATE -->
+  <div class="tab-content" id="top">
+    <h3>Top Candidate Jobs</h3>
+    <p>Exclusive jobs for top candidates.</p>
+  </div>
+
+  <!-- PREFERENCES -->
+  <div class="tab-content" id="preferences">
+    <h3>Set Your Preferences</h3>
+    <p>Add role, location, and salary preferences.</p>
+  </div>
+
+</div>
+
+      <div class="pref">
+        <span>Preferred work location</span>
+        <button>Add</button>
+      </div>
+
+      <div class="pref">
+        <span>Preferred salary</span>
+        <button>Add</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4>Get hired by winning a challenge</h4>
+      <p class="small">Powered by doSelect</p>
+      <div class="challenge">
+        Hiring challenge <br>
+        <span>Entry closes by 9 Jan</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="apply.js"></script>
+</body>
+</html>

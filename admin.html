@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+  <li class="menu active" onclick="showSection('dashboardSection', this)">Dashboard</li>
+  <li class="menu" onclick="showSection('applicationsSection', this)">Applications</li>
+  <li class="menu" onclick="showSection('reportsSection', this)">Reports</li>
+  <li onclick="logout()">Logout</li>
+</ul>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <h2>Dashboard Analytics</h2>
+    <p id="loginInfo"></p>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="card">Users <span id="usersCount">0</span></div>
+      <div class="card">Applications <span id="appsCount">0</span></div>
+      <div class="card approved">Approved <span id="approvedCount">0</span></div>
+      <div class="card pending">Pending <span id="pendingCount">0</span></div>
+      <div class="card rejected">Rejected <span id="rejectedCount">0</span></div>
+    </div>
+
+   <!-- APPLICATIONS SECTION -->
+  <section id="applicationsSection" class="section">
+    <h2>Application Management</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Skills</th>
+          <th>Applied Time</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="applicationTable"></tbody>
+    </table>
+  </section>
+
+  <!-- REPORTS SECTION -->
+  <section id="reportsSection" class="section">
+    <h2>Reports</h2>
+    <p>📊 Reports feature coming soon</p>
+  </section>
+
+</main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
